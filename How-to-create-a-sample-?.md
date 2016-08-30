@@ -70,8 +70,13 @@ Go to the file `docs/docs.fsx`.
 Look on the top of the file and find this line:
 ```fsx
 let samples =
-    [ "samples/pixi/basic" ]
+    [ "samples/pixi/basic", "pixi" ]
 ```
+
+Samples is a tuple of string. `(string, string)`
+
+1. The first string is the path to the sample source
+2. The second string is outerDir used to store the generated sample. For example here, the sample will go to `docs/output/samples/pixi/basic`
 
 You can add the path to your folder directory in this list.
 
