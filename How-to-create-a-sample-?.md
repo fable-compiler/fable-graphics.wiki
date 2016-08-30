@@ -79,4 +79,14 @@ You can add the path to your folder directory in this list.
 
 Now you can run the command `build.cmd GenerateDocs` or `build.sh GenerateDocs` depending of your system to make the scripts generate your docs. It's can take some time be patient :).
 
+This command will copy all the files inside your sample directory except:
+
+- `out/` directory
+- `node_modules/` directory
+- index.html file
+- .json file
+- .fsx file
+- .fs file
+- .fsproj file
+
 When finished the generated documentation is placed under `docs\output`
